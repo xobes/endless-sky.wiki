@@ -26,7 +26,7 @@ That page of ideas I had and other bugs I found and intend to fix:
 
 - [ ] Shift-J extreme lag
 - [ ] targeted ship is still selected even when ship has left the system, ought to update to "no target"
-- [ ] The scanner and player ship displays are lacking swizzle [hud_swizzle](https://github.com/xobes/endless-sky/tree/hud_swizzle)
+- [x] The scanner and player ship displays are lacking swizzle [hud_swizzle](https://github.com/xobes/endless-sky/tree/hud_swizzle)
 
 
 # For Kicks
