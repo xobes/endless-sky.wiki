@@ -2,11 +2,11 @@ That page of ideas I had and other bugs I found and intend to fix:
 
 # Enhancements
 
-- [ ] Add planet name to system name e.g. Rutilicus (New Boston) to make it apparent where you landed, upper right.  Search for "no destination" as this is set when landing.
+- [ ] Add planet name to system name e.g. Rutilicus (New Boston) to make it apparent where you landed, upper right.
 - [ ] Journal -- allow capturing player notes
-- [ ] Map -- llow capturing notes about systems displayed in the map
+- [ ] Map -- allow capturing notes about systems displayed in the map
 - [ ] Uninhabited vs Unexplored are difficult to differentiate, consider lighter gray/white for uninhabited.
-- [ ] Map, when showing delta prices -- add color
+- [ ] Map, when showing delta prices -- add color ([xobes:trade_map_delta_colors](https://github.com/xobes/endless-sky/tree/trade_map_delta_colors))
 - [ ] graph of trade price deltas along selected route, all commodities
 - [ ] cargo auto-fill (trade-computer outfit, new outfit type "computer")
 - [ ] "battle computer" -- enhanced target selection controls (fleet/escorts/enemies/disabled/friendly)
@@ -25,7 +25,7 @@ That page of ideas I had and other bugs I found and intend to fix:
 # Bugs
 
 - [ ] Shift-J extreme lag
-- [ ] targeted ship is still selected even when ship has left the system, ought to update to "no target"
+- [/] targeted ship is still selected even when ship has left the system, ought to update to "no target" -- actually the shield indicators disappear, but the ship remains the active target, consider an escort, might be useful to remain targetted.
 - [x] The scanner and player ship displays are lacking swizzle [hud_swizzle](https://github.com/xobes/endless-sky/tree/hud_swizzle); [#10783](https://github.com/endless-sky/endless-sky/pull/10783)
 
 
