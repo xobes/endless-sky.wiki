@@ -31,6 +31,6 @@ That page of ideas I had and other bugs I found and intend to fix:
 
 # For Kicks
 
-- [ ] Space paint -- paint your ship via the outfitter, buy paint to change your swizzle value
+- [ ] Space paint -- paint your ship via the outfitter, buy paint to change your swizzle value (https://github.com/Startingfresher/Prism-Plug-in)
 - [ ] anti-gravity outfit with negative mass properties (anything in the gravity bubble...) ... inter-dimensional storage
 - [ ] tractor beams that attract other ships for capture
