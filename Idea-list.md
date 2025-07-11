@@ -34,7 +34,7 @@ That page of ideas I had and other bugs I found and intend to fix:
 - shift-J to jump as a group causes the message to be spammed to the log
 - outfitter can we be more specific about what attribute(s) will be made negative when trying to install an outfit
 - The Tremoros can be purchased, but immediately triggers the "no means of generating energy" warning
-- possibly related to the fact that the <outfit> is misclassified as <> when it should be under <power systems?>
+- possibly related to the fact that the <Inductive Extractor?> is misclassified as <Engines> when it should be under <power systems> -- perhaps it's both and this was a tradeoff?
 - when doing the initial avgi mission, i did not travel through the second-to-last required point before i landed, i was still granted the ability to buy ships before I backtracked to that waypoint to then come back and complete the mission. (screenshot)
 - heliarch recon missions are a rip-off
 - player info panel, can we sort by (has jump drive?), distance away? ship class (i want to find my fighters)
