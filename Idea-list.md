@@ -6,7 +6,7 @@ That page of ideas I had and other bugs I found and intend to fix:
 - [ ] Journal -- allow capturing player notes
 - [ ] Map -- allow capturing notes about systems displayed in the map
 - [ ] Uninhabited vs Unexplored are difficult to differentiate, consider lighter gray/white for uninhabited.
-- [ ] Map, when showing delta prices -- add color ([xobes:trade_map_delta_colors](https://github.com/xobes/endless-sky/tree/trade_map_delta_colors))
+- [X] Map, when showing delta prices -- add color ([xobes:trade_map_delta_colors](https://github.com/xobes/endless-sky/tree/trade_map_delta_colors))
 - [ ] graph of trade price deltas along selected route, all commodities
 - [ ] cargo auto-fill (trade-computer outfit, new outfit type "computer")
 - [ ] "battle computer" -- enhanced target selection controls (fleet/escorts/enemies/disabled/friendly)
@@ -27,6 +27,28 @@ That page of ideas I had and other bugs I found and intend to fix:
 - [ ] Shift-J extreme lag
 - [/] targeted ship is still selected even when ship has left the system, ought to update to "no target" -- actually the shield indicators disappear, but the ship remains the active target, consider an escort, might be useful to remain targetted.
 - [x] The scanner and player ship displays are lacking swizzle [hud_swizzle](https://github.com/xobes/endless-sky/tree/hud_swizzle); [#10783](https://github.com/endless-sky/endless-sky/pull/10783)
+- sell 1 ton -- this is happening because when doing buy all, something (e.g. anomulous mass? or iron ore?) is not being counted in the buy process
+- From Cardea, navigating to Miaplacious (after already travelling the wormhole), only the flagship uses the wormhole, the others jump to Umbral
+
+- when a ship overheats (and a button is being pressed), the log fills up instantly with "Your ship is overheated"
+- shift-J to jump as a group causes the message to be spammed to the log
+- outfitter can we be more specific about what attribute(s) will be made negative when trying to install an outfit
+- The Tremoros can be purchased, but immeditately triggers the "no means of generating energy" warning
+- possibly related to the fact that the <outfit> is misclassified as <> when it should be under <power systems?>
+- when doing the initial avgi mission, i did not travel through the second-to-last required point before i landed, i was still granted the ability to buy ships before I backtracked to that waypoint to then come back and complete the mission. (screenshot)
+- heliarch recon missions are a rip-off
+- player info panel, can we sort by (has jump drive?), distance away? ship class (i want to find my fighters)
+
+- do the math on enegery/heat -- it's really hard to understand, esp. "max" -- which is a capacity
+- how is corrosion damage different from hull damage -- and can we make that clear in the tool tips?
+
+- coloration of active job vs other jobs in the "Your current missions" key is unclear (white vs gray) as opposed to the shades of blue
+
+- "Toggle turret tracking" setting has useless tooltip "Toggle the 'Turret tracking' setting"
+
+- what if every hyperdrive had an escape pod feature? (flip the script) and that would allow you to go back (mission generated) to save your crew?
+
+
 
 
 # For Kicks
