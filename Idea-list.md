@@ -38,6 +38,7 @@ That page of ideas I had and other bugs I found and intend to fix:
 - X when doing the initial avgi mission, i did not travel through the second-to-last required point before i landed, i was still granted the ability to buy ships before I backtracked to that waypoint to then come back and complete the mission. (screenshot)
 - X heliarch recon missions are a rip-off
 - [ ] player info panel, can we sort by (has jump drive?), distance away? ship class (i want to find my fighters)
+- [ ] implement shift modifier to deploy/recall to always recall (consider partially loaded)
 
 - [ ] do the math on enegery/heat -- it's really hard to understand, esp. "max" -- which is a capacity
 - X how is corrosion damage different from hull damage -- and can we make that clear in the tool tips?
