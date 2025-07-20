@@ -24,6 +24,8 @@ That page of ideas I had and other bugs I found and intend to fix:
 
 # Bugs
 
+- [ ] cannot click escorted ship in mini-display
+- [ ] no visual differentiation between escorts/fighters (owned/controlled) vs escorted ship (not owned/controlled)
 - [ ] Shift-J extreme lag
 - [/] targeted ship is still selected even when ship has left the system, ought to update to "no target" -- actually the shield indicators disappear, but the ship remains the active target, consider an escort, might be useful to remain targetted.
 - [x] The scanner and player ship displays are lacking swizzle [hud_swizzle](https://github.com/xobes/endless-sky/tree/hud_swizzle); [#10783](https://github.com/endless-sky/endless-sky/pull/10783)
